@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "donutauction",
+  "version": "1.0.0",
+  "name": "DonutSMP Auction Assistant",
+  "description": "Auction price helper for DonutSMP. Made by Endex. Support me: buymeacoffee.com/supportendex",
+  "authors": ["Endex"],
+  "contact": { "homepage": "https://buymeacoffee.com/supportendex" },
+  "icon": "assets/donutauction/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.endex.auction.AssistantMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
